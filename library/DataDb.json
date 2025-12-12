@@ -1,0 +1,166 @@
+[
+  {
+    "id": "1–5 December 2025",
+    "data": [
+      {
+        "date": "Dec 1 2025",
+        "dayLabel": "Monday",
+        "tasks": [
+          {
+            "id": "task-1765482043883",
+            "name": "c nb",
+            "hours": 10,
+            "project": "Project B",
+            "workType": "Development"
+          }
+        ]
+      },
+      {
+        "date": "Dec 2 2025",
+        "dayLabel": "Tuesday",
+        "tasks": [
+          {
+            "id": "task-1765481474082",
+            "name": "nbvg",
+            "hours": 4,
+            "project": "Project B",
+            "workType": "Design"
+          }
+        ]
+      },
+      {
+        "date": "Dec 3 2025",
+        "dayLabel": "Wednesday",
+        "tasks": [
+          {
+            "id": "task-1765481492413",
+            "name": "vv v",
+            "hours": 4,
+            "project": "Project B",
+            "workType": "Design"
+          }
+        ]
+      },
+      {
+        "date": "Dec 4 2025",
+        "dayLabel": "Thursday",
+        "tasks": [
+          {
+            "id": "task-1765481547925",
+            "name": "vcxb",
+            "hours": 20,
+            "project": "Project B",
+            "workType": "Design"
+          }
+        ]
+      },
+      {
+        "date": "Dec 5 2025",
+        "dayLabel": "Friday",
+        "tasks": [
+          {
+            "id": "task-1765481519196",
+            "name": "vbcvbc",
+            "hours": 4,
+            "project": "Project A",
+            "workType": "Design"
+          }
+        ]
+      }
+    ],
+    "totalHours": 42
+  },
+  {
+    "id": "8–12 December 2025",
+    "data": [
+      {
+        "date": "Dec 8 2025",
+        "dayLabel": "Monday",
+        "tasks": [
+          {
+            "id": "task-1765515478603",
+            "name": "asd",
+            "hours": 6,
+            "project": "Project B",
+            "workType": "Design"
+          }
+        ]
+      },
+      {
+        "date": "Dec 9 2025",
+        "dayLabel": "Tuesday",
+        "tasks": []
+      },
+      {
+        "date": "Dec 10 2025",
+        "dayLabel": "Wednesday",
+        "tasks": []
+      },
+      {
+        "date": "Dec 11 2025",
+        "dayLabel": "Thursday",
+        "tasks": []
+      },
+      {
+        "date": "Dec 12 2025",
+        "dayLabel": "Friday",
+        "tasks": [
+          {
+            "id": "task-1765515500869",
+            "name": "bnvbcvb",
+            "hours": 4,
+            "project": "Project A",
+            "workType": "Design"
+          }
+        ]
+      }
+    ],
+    "totalHours": 10
+  },
+  {
+    "id": "15–19 December 2025",
+    "data": [
+      {
+        "date": "Dec 15 2025",
+        "dayLabel": "Monday",
+        "tasks": [
+          {
+            "id": "task-1765515647614",
+            "name": "asdasd",
+            "hours": 4,
+            "project": "Project B",
+            "workType": "Design"
+          },
+          {
+            "id": "task-1765515663759",
+            "name": "asdasd",
+            "hours": 4,
+            "project": "Project B",
+            "workType": "Design"
+          }
+        ]
+      },
+      {
+        "date": "Dec 16 2025",
+        "dayLabel": "Tuesday",
+        "tasks": []
+      },
+      {
+        "date": "Dec 17 2025",
+        "dayLabel": "Wednesday",
+        "tasks": []
+      },
+      {
+        "date": "Dec 18 2025",
+        "dayLabel": "Thursday",
+        "tasks": []
+      },
+      {
+        "date": "Dec 19 2025",
+        "dayLabel": "Friday",
+        "tasks": []
+      }
+    ],
+    "totalHours": 8
+  }
+]
